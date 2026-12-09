@@ -8,7 +8,8 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <Button Content="Button" HorizontalAlignment="Left" Margin="102,37,0,0" VerticalAlignment="Top"/>
-        <Rectangle HorizontalAlignment="Left" Height="100" Margin="400,199,0,0" Stroke="Black" VerticalAlignment="Top" Width="100" Fill="#FF3491D7"/>
+        <Rectangle HorizontalAlignment="Left" Height="100" Margin="400,199,0,0" Stroke="Black" VerticalAlignment="Top" Width="100" Fill="#FFD73434"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="557,102,0,0" VerticalAlignment="Top" Height="58" Width="93"/>
 
     </Grid>
 </Window>
