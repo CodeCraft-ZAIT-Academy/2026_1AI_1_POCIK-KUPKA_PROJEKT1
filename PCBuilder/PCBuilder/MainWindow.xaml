@@ -7,9 +7,10 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="102,37,0,0" VerticalAlignment="Top"/>
-        <Rectangle HorizontalAlignment="Left" Height="100" Margin="400,199,0,0" Stroke="Black" VerticalAlignment="Top" Width="100" Fill="#FFD73434"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="557,102,0,0" VerticalAlignment="Top" Height="58" Width="93"/>
-
+        <Button Content="Button" HorizontalAlignment="Left" Margin="125,158,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="248,168,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="383,158,0,0" VerticalAlignment="Top"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="557,178,0,0" VerticalAlignment="Top"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" Text="PC BUILDER" VerticalAlignment="Top" Width="604" Height="111" Foreground="Black" FontSize="50" FontWeight="Bold" TextAlignment="Center"/>
     </Grid>
 </Window>
