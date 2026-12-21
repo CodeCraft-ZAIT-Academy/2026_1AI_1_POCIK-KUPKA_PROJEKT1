@@ -8,4 +8,14 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="img\15155a23-d8a1-4ae2-930e-960f9ac7d8c7.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="img\15155a23-d8a1-4ae2-930e-960f9ac7d8c7.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
 </Project>

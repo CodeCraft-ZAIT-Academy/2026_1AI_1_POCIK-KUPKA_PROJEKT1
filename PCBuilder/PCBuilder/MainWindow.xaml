@@ -7,10 +7,20 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="125,158,0,0" VerticalAlignment="Top"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="248,168,0,0" VerticalAlignment="Top"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="383,158,0,0" VerticalAlignment="Top"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="557,178,0,0" VerticalAlignment="Top"/>
-        <TextBlock HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" Text="PC BUILDER" VerticalAlignment="Top" Width="604" Height="111" Foreground="Black" FontSize="50" FontWeight="Bold" TextAlignment="Center"/>
+        <Button x:Name="button_procesory" Content="Procesory" HorizontalAlignment="Left" Margin="137,273,0,0" VerticalAlignment="Top" Height="47" Width="98"/>
+        <Button x:Name="button_grafK" Content="Grafické karty" HorizontalAlignment="Left" Margin="272,273,0,0" VerticalAlignment="Top" Height="47" Width="98"/>
+        <Button x:Name="button_ramky" Content="Ramky" HorizontalAlignment="Left" Margin="416,273,0,0" VerticalAlignment="Top" Height="47" Width="98"/>
+        <Button x:Name="button_disky" Content="Disky" HorizontalAlignment="Left" Margin="544,273,0,0" VerticalAlignment="Top" Height="47" Width="98"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,71,0,0" TextWrapping="Wrap" Text="PC BUILDER" VerticalAlignment="Top" Width="604" Height="111" Foreground="Black" FontSize="50" FontWeight="Bold" TextAlignment="Center"/>
+        <Image Margin="507,28,78,204" Source="/img/15155a23-d8a1-4ae2-930e-960f9ac7d8c7.png" Stretch="Fill" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-0.677"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
     </Grid>
 </Window>
